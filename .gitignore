@@ -1,0 +1,8 @@
+node_modules
+.env
+.env
+.env.local
+.venv/
+__pycache__/
+*.joblib
+node_modules/
